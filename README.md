@@ -21,7 +21,7 @@
 
 ### 👨‍💻 About Me
 
-Hi! I’m **Michail Panagiotis Bofos** - but you can call me Michalis. I’m a passionate developer with a strong academic background and a keen interest in Artificial Intelligence and software development.
+Hi! I’m **Michail Panagiotis Bofos** - but you can call me Michalis. I’m a passionate developer with a strong academic background and a keen interest in Artificial Intelligence and software development. I'm currently working as a DevOps Engineer at Rabobank, particularly on the Event Streaming domain.
 
 
 🎓 I hold a **BSc in Computer Science** from the [**University of Cyprus**](https://www.cs.ucy.ac.cy/?lang=en) and a **MSc in Artificial Intelligence** from [**Utrecht University**](https://www.uu.nl/en/masters/artificial-intelligence).  
@@ -49,11 +49,12 @@ Hi! I’m **Michail Panagiotis Bofos** - but you can call me Michalis. I’m a p
 
 ### 📚 Favorite Reads
 
+- <a href="https://www.goodreads.com/book/show/21031.When_Nietzsche_Wept">When Nietzsche Wept</a> - Irvin D. Yalom, MD
 - <a href="https://www.goodreads.com/book/show/21027.Love_s_Executioner_and_Other_Tales_of_Psychotherapy">Love's Executioner and Other Tales of Psychotherapy</a> - Irvin D. Yalom, MD
 - <a href="https://www.goodreads.com/book/show/21030.Lying_on_the_Couch">Lying on the Couch</a> - Irvin D. Yalom, MD
 - <a href="https://www.goodreads.com/book/show/11084145-steve-jobs">Steve Jobs</a> - Walter Isaacson
 - <a href="https://www.goodreads.com/book/show/27220736-shoe-dog">Shoe Dog</a> - Phil Knight
-- <a href="https://www.goodreads.com/book/show/18213403-no-place-to-hide">No Place to Hide</a> - Glenn Greenwald
+<!-- - <a href="https://www.goodreads.com/book/show/18213403-no-place-to-hide">No Place to Hide</a> - Glenn Greenwald -->
 
 ---
 
