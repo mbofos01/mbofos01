@@ -12,6 +12,7 @@
 <div align="center">
 
 [![Listen Along](https://img.shields.io/badge/Listen%20Along-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://spotify-broadcast-frontend.vercel.app/)
+[![Advent of Code 2026](https://img.shields.io/badge/%F0%9F%8E%84%20Advent%20of%20Code-2026-B22222?style=for-the-badge&labelColor=165B33&logo=adventofcode&logoColor=white)](https://github.com/mbofos01/advent-of-code-2026)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michail-panagiotis-bofos/)
 [![Visit my Website](https://img.shields.io/badge/Visit%20my%20Website-gray?style=for-the-badge&logo=github&logoColor=white)](https://mbofos01.github.io/)
 [![View my CV](https://img.shields.io/badge/View%20my%20CV-FF5733?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mbofos01.github.io/assets/documents/MichailPanagiotisBofos_CV.pdf)
@@ -88,7 +89,7 @@ Hi! I’m **Michail Panagiotis Bofos** - but you can call me Michalis. I’m a p
   <img alt="Docker" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg"/>
   <img alt="RabbitMQ" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"/>
   <img alt="Kafka" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original-wordmark.svg"/>
-  <img alt="Kafka" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg"/>
+  <img alt="Kafka" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apache-spark-original.svg"/>
   <img alt="DBeaver" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg"/>
   <img alt="HTML" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg"/>
   <img alt="CSS" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg"/>
